@@ -944,6 +944,7 @@ background-color: rgba(131, 179, 211, 0.122);
 .hotels-button-list {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   max-width: 160px;
 }
@@ -1009,7 +1010,6 @@ background-color: rgba(131, 179, 211, 0.122);
   background-image: url("../images/select-arrow.svg");
   background-repeat: no-repeat;
   background-position: right 18px center;
-  transition: all 0.2 ease;
 }
 
 .select-control:hover {
