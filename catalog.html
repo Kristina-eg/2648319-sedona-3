@@ -50,7 +50,7 @@
       </nav>
     </header>
 
-    <main class="main-container main-catalog" data-test="main">
+    <main class="main-inner" data-test="main">
       <section class="header-inner" data-test="filter">
         <h1 class="header-inner-title title-reset">Гостиницы Седоны</h1>
         <ul class="breadcrumbs list-reset">
@@ -143,7 +143,7 @@
           </select>
           <ul class="hotels-button-list list-reset">
             <li class="hotels-button-item">
-              <a class="hotels-button btn-1" href="catalog.html?view=tile">
+              <a class="hotels-button btn-1 hotels-current" href="catalog.html?view=tile">
                 <span class="visually-hidden">Показать карточки</span>
               </a>
             </li>
@@ -161,8 +161,10 @@
         </div>
         <ul class="hotels-cards list-reset">
           <li class="cards-item">
-            <img class="card-img" src="images/hotel-1.jpg" alt="Вид на звездное небо из скального проема" width="300" height="212">
-            <h3 class="cards-title title-reset">Amara Resort & Spa</h3>
+            <a class="card-link" href="#">
+              <img class="card-img" src="images/hotel-1.jpg" alt="Вид на звездное небо из скального проема" width="300" height="212">
+              <h3 class="cards-title title-reset">Amara Resort & Spa</h3>
+            </a>
             <p class="card-control text-reset">Гостиница</p>
             <p class="card-price text-reset">От 4000 ₽</p>
             <a href="#" class="card-button">Подробнее</a>
@@ -171,8 +173,10 @@
             <p class="card-rating text-reset">Рейтинг: 8,5</p>
           </li>
           <li class="cards-item">
-            <img class="card-img" src="images/hotel-2.jpg" alt="Красные скалы и радуга в вечернем свете" width="300" height="212">
-            <h3 class="cards-title title-reset">Villas at Poco Diablo</h3>
+            <a class="card-link" href="#">
+              <img class="card-img" src="images/hotel-2.jpg" alt="Красные скалы и радуга в вечернем свете" width="300" height="212">
+              <h3 class="cards-title title-reset">Villas at Poco Diablo</h3>
+            </a>
             <p class="card-control text-reset">Гостиница</p>
             <p class="card-price text-reset">От 5000 ₽</p>
             <a href="#" class="card-button">Подробнее</a>
@@ -181,8 +185,10 @@
             <p class="card-rating text-reset">Рейтинг: 9,2</p>
           </li>
           <li class="cards-item">
-            <img class="card-img" src="images/hotel-3.jpg" alt="Красные горы в пустыне на закате" width="300" height="212">
-            <h3 class="cards-title title-reset">Desert Quail Inn</h3>
+            <a class="card-link" href="#">
+              <img class="card-img" src="images/hotel-3.jpg" alt="Красные горы в пустыне на закате" width="300" height="212">
+              <h3 class="cards-title title-reset">Desert Quail Inn</h3>
+            </a>
             <p class="card-control text-reset">Гостиница</p>
             <p class="card-price text-reset">От 2500 ₽</p>
             <a href="#" class="card-button">Подробнее</a>
@@ -191,8 +197,10 @@
             <p class="card-rating text-reset">Рейтинг: 6,9</p>
           </li>
           <li class="cards-item">
-            <img class="card-img" src="images/hotel-4.jpg" alt="Скала на фоне ночного звездного неба" width="300" height="212">
-            <h3 class="cards-title title-reset">GreenTree Inn</h3>
+            <a class="card-link" href="#">
+              <img class="card-img" src="images/hotel-4.jpg" alt="Скала на фоне ночного звездного неба" width="300" height="212">
+              <h3 class="cards-title title-reset">GreenTree Inn</h3>
+            </a>
             <p class="card-control text-reset">Гостиница</p>
             <p class="card-price text-reset">От 1500 ₽</p>
             <a href="#" class="card-button">Подробнее</a>
@@ -222,7 +230,7 @@
           </li>
         </ul>
       </section>
-      <section class="subscription subscription-catalog">
+      <section class="subscription">
         <div class="subscription-container">
           <h2 class="subscription-title title title-reset">Подпишитесь на рассылку</h2>
           <p class="subscription-text text-reset">Только полезная информация и никакого спама, честное бойскаутское!</p>
@@ -262,9 +270,9 @@
           </a>
         </li>
       </ul>
-      <addres class="footer-phone">
+      <div class="footer-phone">
         <a href="tel:+78128121212" class="contact-phone">+7 (812) 812-12-12</a>
-      </addres>
+      </div>
       <a href="#" class="logo-htmlacademy">
         <span class="visually-hidden">Логотип HTML Academy</span>
         <svg xmlns="http://www.w3.org/2000/svg" width="115" height="33" fill="none" viewBox="0 0 115 33">
