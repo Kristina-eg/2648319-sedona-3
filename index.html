@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8">
     <title>HTML Academy: Седона</title>
+    <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="styles/style.css">
   </head>
   <body>
@@ -86,7 +87,7 @@
           </li>
         </ul>
       </section>
-      <section class="section-about" data-test="search">
+      <section class="section-about" data-test="service">
         <div class="about-container">
         <h2 class="section-about-title title title-reset">Приезжайте в Седону отдохнуть в комфорте и уюте!</h2>
         <p class="section-about-text text-reset">Опытный персонал и качественное обслуживание!</p>
@@ -106,14 +107,14 @@
           </li>
         </ul>
       </section>
-      <section class="section-booking" data-test="subscribe">
+      <section class="section-booking" data-test="search">
         <div class="section-booking-container">
           <h2 class="booking-title title title-reset">Заинтересовались?</h2>
           <p class="booking-text text-reset">Укажите предполагаемые даты поездки,<br> и мы покажем вам лучшие предложения гостиниц в Седоне</p>
           <button class="booking-button button" type="button">Поиск гостиницы в Седоне</button>
         </div>
       </section>
-      <section class="subscription">
+      <section class="subscription" data-test="subscribe">
         <div class="subscription-container">
         <h2 class="subscription-title title title-reset">Подпишитесь на рассылку</h2>
         <p class="subscription-text text-reset">Только полезная информация и никакого спама, честное бойскаутское!</p>
@@ -172,13 +173,17 @@
       </button>
 
       <form class="search-form" action="https://echo.htmlacademy.ru/" method="post">
-        <label class="form-label" for="arrival-date">Дата Заезда:</label>
-        <input class="field field-date" type="text" id="arrival-date" value="27 апреля 2020" placeholder="Укажите дату" required>
-        <span class="field-message field-message-error">Мы не можем отправить вас в прошлое.</span>
+        <label class="form-label form-label-date" for="arrival-date">Дата Заезда:</label>
+        <div class="field-group">
+          <input class="field field-date" type="text" id="arrival-date" value="27 апреля 2020" placeholder="Укажите дату" required>
+          <span class="field-message field-message-error">Мы не можем отправить вас в прошлое.</span>
+        </div>
 
-        <label class="form-label" for="departure-date">Дата Выезда:</label>
-        <input class="field field-date" type="text" id="departure-date" value="1 сентября 2023" placeholder="Укажите дату" required>
-        <span class="field-message">На эти даты есть свободные номера. Пока есть.</span>
+        <label class="form-label form-label-date" for="departure-date">Дата Выезда:</label>
+        <div class="field-group">
+          <input class="field field-date" type="text" id="departure-date" value="1 сентября 2023" placeholder="Укажите дату" required>
+          <span class="field-message">На эти даты есть свободные номера. Пока есть.</span>
+        </div>
 
         <label class="form-label" for="adults-count">Взрослые:</label>
         <div class="counter-box">
